@@ -48,7 +48,7 @@ for w in wordlist:
 ```
 The result of the Python program outputs a list of keywords from issue #118 and the recognized entity name.
 
-![alt text](https://raw.githubusercontent.com/choweric-hkbu/TVWeek/main/ner_output.png "Named Entity Recognition Output")
+![alt text](ner_output.png "Named Entity Recognition Output")
 
 ---
 
@@ -94,7 +94,7 @@ for result in data['Results']:
 
 The result of the Python program outputs images with green bounding boxes on detected faces.
 
-![alt text](https://raw.githubusercontent.com/choweric-hkbu/TVWeek/main/face_recognition_output.png "Face Recognition Output")
+![alt text](face_recognition_output.png "Face Recognition Output")
 
 
 
